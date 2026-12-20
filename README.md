@@ -1,1 +1,1 @@
-dowload in `https://github.com/PNMnasa/forsound-assets.git`
+download in `https://github.com/PNMnasa/forsound-assets.git`
